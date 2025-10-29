@@ -38,3 +38,14 @@ class Stack:
             while current:
                 print(current.data)
                 current = current.next
+
+# run
+if __name__ == "__main__":
+    stack = Stack()
+    stack.push("A+B+C)*D")
+    stack.push("A*(B+C)/D")
+    stack.push("(A*(B+C^D))")
+    stack.print_stack()
+    print("Popped:", stack.pop())
+    print("Top element:", stack.peek())
+    stack.print_stack()

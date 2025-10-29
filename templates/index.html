@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home Page</title>
+</head>
+<body>
+    <h1 style="padding: 130px;"></h1>
+    <h1 class="header-style-1">Thy Presence is Hereby Acknowledged Within Dave's Domain</h1>
+    <nav style="padding: 10px; font-size: 20px; gap: 1000px;">
+        <a href="/profile" class="nav-link">Profile</a>
+        <a href="/works" class="nav-link">Works</a>
+        <a href="/contact" class="nav-link">Contact</a>
+    </nav>
+    <h1 style="padding:130px;"></h1>
+
+    <h1 style="padding: 170px;"></h1>
+    <h1 class="header-style-1">About Me</h1>
+    <h4>DAVE MICHAEL PALMES SINSIOCO</h4>
+    <p>A humble member of the  bachelor of Science in Computer Engineering Block 2-2, 
+    currently taking up Data Structure and Algorithms as a subject.</p>
+    <p>He firmly believes that "Everyone deserves to be punished but the love of God is beyond any sin."</p>
+    <h1 style="padding: 130px;"></h1>
+
+    <h1 style="padding: 160px;"></h1>
+    <h1>My Works</h1>
+    <form method="POST">
+        <h3>Uppercase Converter</h3>
+        <input type="text" name="text" placeholder="Enter text" required>
+        <button type="submit" name="to_uppercase">Convert</button>
+        <div id="Result">
+            {% if uppercase_result %}
+                <p>Result: {{ uppercase_result }}</p>
+                <script>
+                window.onload = () => {
+                document.getElementById("Result").scrollIntoView({ behavior: "smooth", block: "center" });
+                };
+                </script>
+            {% endif %}
+        </div>
+    </form>
+    <form method="POST">
+        <h3>Circle Area</h3>
+        <input type="number" step="any" name="radius" placeholder="Radius" required>
+        <button type="submit" name="circle_area">Compute</button>
+        <div id="Result">
+            {% if circle_result %}
+                <p>Area: {{ circle_result }}</p>
+                <script>
+                window.onload = () => {
+                document.getElementById("Result").scrollIntoView({ behavior: "smooth", block: "center" });
+                };
+                </script>
+            {% endif %}
+        </div>
+    </form>
+    <form method="POST">
+        <h3>Triangle Area</h3>
+        <input type="number" step="any" name="base" placeholder="Base" required>
+        <input type="number" step="any" name="height" placeholder="Height" required>
+        <button type="submit" name="triangle_area">Compute</button>
+        <div id="Result">
+            {% if triangle_result %}
+                <p>Area: {{ triangle_result }}</p>
+                <script>
+                window.onload = () => {
+                document.getElementById("Result").scrollIntoView({ behavior: "smooth", block: "center" });
+                };
+                </script>
+            {% endif %}
+        </div>
+    </form>
+    <h1 style="padding: 100px;"></h1>
+
+    <h1 style="padding: 130px;"></h1>
+    <h1 class="header-style-1">Contacts</h1>
+    <h4>Contact Number: 09542235517</h5>
+    <h4>Email: Sinsiocodave@gmail.com</h5>
+    <h4><a href="https://github.com/DaveSinsioco" style="color: inherit;">GitHub Profile: DaveSinsioco</a></h4>
+    <h1 style="padding: 130px;"></h1>
+
+    <style>
+    .header-style-1 {
+        text-align: center;
+        padding: 10px;
+        font-size: 40px;
+    }
+    body {
+        background-image: url("{{ url_for('static', filename='images/dark.png') }}");
+        background-repeat: repeat-y;
+        background-size: 100% auto;
+        background-position: top;
+        color: #ffffff;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        
+    }
+    .nav-link {
+        text-decoration: none;
+        color: inherit;
+        font-weight: bold;
+        font-size: 20px;
+        border: #ffffff solid 1px;
+    }
+    form {
+            display: inline-flex;
+            margin: 20px auto;
+            background: #ffffff;
+            padding: 20px;
+            border: 3px solid #000000;
+            width: auto;
+            height: 50px;
+        }
+    @media (prefers-color-scheme: dark) {
+        form {
+            background: #222222;
+            border: 3px solid #ffffff;
+        }
+    }
+    input {
+        margin: 5px;
+        padding: 10px;
+    }
+    button {
+        margin: 5px;
+        padding: 10px;
+    }
+    </style>
+</body>
+</html>

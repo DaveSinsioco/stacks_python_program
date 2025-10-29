@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile Page</title>
+</head>
+<body>
+    <h1 style="padding: 130px;"></h1>
+    <h1 class="header-style-1">About Me</h1>
+    <h4 style="text-align: center;">DAVE MICHAEL PALMES SINSIOCO</h4>
+    <p style="text-align: center;">A humble member of the Bachelor of Science in Computer Engineering Block 2-2, 
+    currently taking up Data Structure and Algorithms as a subject.</p>
+    <p style="text-align: center;">He firmly believes that "Everyone deserves to be punished but the love of God is beyond any sin."</p>
+    <h1 style="padding: 130px;"></h1>
+    <button onclick="history.back()">Back</button>
+
+    <style>
+    .header-style-1 {
+        text-align: center;
+        padding: 10px;
+        font-size: 40px;
+    }
+    body {
+        background-image: url("{{ url_for('static', filename='images/dark.png') }}");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        color: #ffffff;
+        font-family: Arial, sans-serif;
+        text-align: center;
+    }
+    .nav-link {
+        text-decoration: none;
+        color: inherit;
+        font-weight: bold;
+        font-size: 20px;
+        border: #ffffff solid 1px;
+    }
+    button {
+            margin: 5px;
+            padding: 10px;
+        }
+    </style>
+</body>
+</html>

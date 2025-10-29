@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contacts</title>
+</head>
+<body>
+    <h1 style="padding: 130px;"></h1>
+    <h1 class="header-style-1">Contacts</h1>
+    <h4>Contact Number: 09542235517</h5>
+    <h4>Email: Sinsiocodave@gmail.com</h5>
+    <h4><a href="https://github.com/DaveSinsioco" style="color: inherit;">GitHub Profile: DaveSinsioco</a></h4>
+    <h1 style="padding: 130px;"></h1>
+    <button onclick="history.back()">Back</button>
+
+    <style>
+    .header-style-1 {
+        text-align: center;
+        padding: 10px;
+        font-size: 40px;
+    }
+    body {
+        background-image: url("{{ url_for('static', filename='images/dark.png') }}");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        color: #ffffff;
+        font-family: Arial, sans-serif;
+        text-align: center;
+    }
+    .nav-link {
+        text-decoration: none;
+        color: inherit;
+        font-weight: bold;
+        font-size: 20px;
+        border: #ffffff solid 1px;
+    }
+    button {
+            margin: 5px;
+            padding: 10px;
+        }
+    </style>
+</body>
+</html>
