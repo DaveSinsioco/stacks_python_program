@@ -34,6 +34,15 @@
             <p>Area: {{ triangle_result }}</p>
         {% endif %}
     </form>
+
+    <form method="POST">
+        <h3>Infix to Postfix</h3>
+        <input type="text" name="infix_expression" placeholder="Infix Expression" required>
+        <button type="submit" name="infix_to_postfix">Convert to Postfix</button>
+        {% if postfix_result %}
+            <p>Postfix Expression: {{ postfix_result }}</p>
+        {% endif %}
+    </form>
     <h1 style="padding: 100px;"></h1>
     <button onclick="history.back()">Back</button>
 

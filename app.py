@@ -7,6 +7,7 @@ def index():
     uppercase_result = None
     circle_result = None
     triangle_result = None
+    postfix_result = None
 
     if request.method == 'POST':
         if 'to_uppercase' in request.form:
@@ -28,7 +29,13 @@ def index():
             except ValueError:
                 triangle_result = "Invalid input"
 
-    return render_template('index.html', uppercase_result=uppercase_result, circle_result=circle_result, triangle_result=triangle_result)
+        elif 'infix_to_postfix' in request.form:
+            from stack_algorithm_implementation import Stack
+            expression = request.form['infix_expression']
+            stack = Stack()
+            postfix_result = stack.infix_to_postfix(expression)
+
+    return render_template('index.html', uppercase_result=uppercase_result, circle_result=circle_result, triangle_result=triangle_result, postfix_result=postfix_result)
 
 @app.route('/profile')
 def profile():
@@ -39,6 +46,7 @@ def works():
     uppercase_result = None
     circle_result = None
     triangle_result = None
+    postfix_result = None
 
     if request.method == 'POST':
         if 'to_uppercase' in request.form:
@@ -60,7 +68,13 @@ def works():
             except ValueError:
                 triangle_result = "Invalid input"
 
-    return render_template('works.html', uppercase_result=uppercase_result, circle_result=circle_result, triangle_result=triangle_result)
+        elif 'infix_to_postfix' in request.form:
+            from stack_algorithm_implementation import Stack
+            expression = request.form['infix_expression']
+            stack = Stack()
+            postfix_result = stack.infix_to_postfix(expression)
+
+    return render_template('works.html', uppercase_result=uppercase_result, circle_result=circle_result, triangle_result=triangle_result, postfix_result=postfix_result)
 
 @app.route('/contact')
 def contact():
